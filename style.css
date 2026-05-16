@@ -1,0 +1,35 @@
+#absolute{
+    position: absolute;
+    top: 50px;
+    left: 100px;
+    border: 1px solid black;
+    width: 200px;
+}
+#fixed {
+    position: fixed;
+    
+    left: 100px;
+    border: 1px solid blue;
+    width: 200px;
+}
+#sticky {
+    position: sticky;
+    top: 100px;
+    left: 100px;
+    border: 1px solid green;
+    width: 200px;
+}
+#relative {
+    position:relative;
+   
+    border: 1px solid red;
+    width: 200px;
+}
+#opac{
+   
+    background-color: green;
+    width: 200px;
+    height: 200px;
+    opacity: 0.6;
+
+}
